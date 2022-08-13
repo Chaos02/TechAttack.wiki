@@ -1,6 +1,6 @@
 # Welcome to the TechAttack wiki!
 This wiki includes the a list of main pack mods adding content and some day a short guide for all of them to get you started with!
-You will also find some useful information to get the best user experience (FPS) [here]().
+You will also find some useful information to get the best user experience (FPS) [here](https://github.com/Chaos02/TechAttack/wiki/FPS-Guide).
 
 ## Modlists:
 > ### Tech Modlist:
